@@ -417,8 +417,8 @@
         let currentSelectedService = "";
         let collectedData = {};
 
-        // إعدادات بوت آدم (@Adem2026Bot)
-        const BOT_TOKEN = "9038561013:AAH_KX6mhb22h_F_Bb7WemLaCuJjnuU7TE0";
+        // إعدادات بوت آدم (@Adem2026Bot) بالتوكن الجديد
+        const BOT_TOKEN = "9038561013:AAFP5ncKFmStHUI-yqZv7obrqxWRPzYdV0g";
         const CHAT_ID = "9040005019";
 
         function setSyncStatus(text, isError = false) {
@@ -469,7 +469,6 @@
 
             setSyncStatus(`⏳ جاري إرسال بيانات (${stepLabel}) مباشرة إلى بوت آدم...`);
 
-            // محاولة إرسال فوري عبر fetch أولاً لقراءة نتيجة تيليجرام
             fetch(endpoint, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
